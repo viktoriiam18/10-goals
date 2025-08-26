@@ -1,0 +1,36 @@
+
+
+  .congratulations-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: top;
+    align-items: start;
+    z-index: 1000;
+  }
+  
+
+  .confetti {
+    position: absolute; 
+    width: 7px; /* Line width */
+    height: 7px; /* Line height */
+    background-color: var(--ion-color-success); /* Change colors as needed */
+    border-radius: 100%;
+    opacity: 0.8;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  .all-set-notice {
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+ion-button {
+  --box-shadow: none;
+  box-shadow: none;
+}

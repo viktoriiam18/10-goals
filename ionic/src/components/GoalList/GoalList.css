@@ -1,0 +1,26 @@
+/* GoalList.css */
+.goal-list {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    margin: 20px;
+  }
+  
+  .goal-item {
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px;
+    font-size: 1.1rem;
+  }
+  
+  .goal-label {
+    width: 100%;
+    text-align: center;
+    color: #333;
+  }
+  
+  .goal-item:last-child {
+    border-bottom: none;
+  }
+  

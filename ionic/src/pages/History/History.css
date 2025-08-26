@@ -1,0 +1,56 @@
+.goal-day {
+    background-color: var(--ion-color-success) !important;
+    color: white !important;
+  }
+/* Make arrows larger */
+.react-calendar__navigation button {
+    font-size: 1.5rem; /* Adjust as needed */
+    width: 3rem; /* Adjust as needed */
+    height: 3rem; /* Adjust as needed */
+    background-color: #007bff; /* Optional: Change background color */
+    color: white; /* Optional: Change arrow color */
+  }
+  
+  /* Style month and year titles */
+  .react-calendar__navigation__label {
+    font-size: 1.5rem; /* Adjust as needed */
+    font-weight: bold;
+    color: #007bff; /* Optional: Change text color */
+  }
+  
+  /* Center align the title */
+  .react-calendar__navigation__label__labelText {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+  
+  /* General calendar styles */
+  .react-calendar {
+    border: none; /* Optional: Remove border */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add shadow */
+    width:100%;
+  }
+  
+  /* Style the days */
+  .react-calendar__tile {
+    font-size: 1rem; /* Adjust as needed */
+    padding: 1rem; /* Adjust as needed */
+  }
+  
+  /* Highlight selected day */
+  .react-calendar__tile--active {
+    background: #007bff; /* Optional: Change background color of selected day */
+    color: white; /* Optional: Change text color of selected day */
+  }
+  
+  /* Highlight goal days */
+  .goal-day {
+    background-color: green !important;
+    color: white !important;
+  }
+  .modal-window-title {
+    color:#fff;
+  }
+  

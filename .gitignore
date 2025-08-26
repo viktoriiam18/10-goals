@@ -1,0 +1,59 @@
+# ---- General ----
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# ---- Node / JS ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+dist/
+build/
+
+# ---- Laravel ----
+/vendor/
+/public/storage
+/storage/*.key
+/storage/logs/
+/storage/framework/cache/data/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/debugbar/
+/bootstrap/cache/*.php
+/.env
+/.env.*.local
+/.phpunit.result.cache
+.phpunit.cache/
+
+# IDE
+/.idea/
+/.vscode/
+
+# ---- Ionic / React (frontend in ./ionic) ----
+ionic/node_modules/
+ionic/.env
+ionic/.env.*.local
+ionic/www/
+ionic/dist/
+ionic/build/
+ionic/coverage/
+
+# Capacitor / Mobile builds (if used)
+android/
+ios/
+*.keystore
+*.jks
+
+# ---- Docker (common) ----
+docker-data/
+*.pid
+
+# ---- Credentials (important) ----
+laravel/credentials/*.json

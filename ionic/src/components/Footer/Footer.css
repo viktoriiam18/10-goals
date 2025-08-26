@@ -1,0 +1,23 @@
+.footer-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px; /* Smaller text for labels */
+  }
+  
+  .footer-button .label {
+    margin-top: 2px;
+    font-size: 10px; /* Smaller text for labels */
+  }
+
+  .footer-button ion-icon {
+    margin-top: 2px;
+    font-size: 25px; /* Smaller text for labels */
+  }
+  .footer-buttons {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }

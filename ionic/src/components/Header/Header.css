@@ -1,0 +1,7 @@
+.header-tool-bar {
+    padding: 0 8px;
+}
+ion-header ion-toolbar {
+    --box-shadow: none;
+    --background: var(--ion-color-primary);
+  }
